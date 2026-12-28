@@ -38,6 +38,14 @@ Odsek 2 vymedzuje pojem pobytu na účely evidencie pobytu občanov uzavretým s
 
 Pre prax je podstatné, že pojem pobytu v tomto zákone je evidenčný a administratívny. Zákon sám v § 3 ods. 3 zdôrazňuje, že prihlásenie na trvalý pobyt nezakladá právo k budove. Iné predpisy môžu pre svoje účely pracovať s odlišným pojmom bydliska alebo skutočného zdržiavania sa; z tohto zákona však vyplýva len to, aký pobyt je evidovaný a od akého dňa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+  > „Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava (uznesenie najvyššieho súdu zo 16. augusta 2016, sp. zn. 2 Ndt 16/2016, uverejnené v Zbierke stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod č. 14, ročník 2017).“
+  *Poznámka:* Evidenčný charakter prihlásenia na trvalý pobyt upravuje v aktuálnom znení § 3 ods. 3; § 3 ods. 7 sa dnes týka povinnosti hlásiť trvalý pobyt.
+- *NS SR* [9So/113/2016](https://www.nsud.sk/data/att/f68/571232.cf2fa8.pdf) — 28. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9So-113-2016.md)
+  > „Vzhľadom na evidenčný charakter prihlásenia sa občana na trvalý pobyt za bydlisko na účely § 1 ods. 1 zákona o poskytovaní vianočného príspevku treba podľa názoru odvolacieho súdu za bydlisko považovať miesto, kde sa táto osoba zdržuje s úmyslom trvale sa tu zdržiavať. Spravidla je to miesto, kde je prihlásená k trvalému pobytu, príp. miesto, kde má osoba rodinu, byt, zamestnanie, poskytovanú lekársku starostlivosť a pod.“
+
 #### Trvalý pobyt
 
 ### § 3
@@ -114,6 +122,11 @@ Súhlas vlastníka sa nevyžaduje v štyroch prípadoch podľa odseku 8 písm. d
 
 Príklad: Občan sa sťahuje do bytu, ktorý vlastnia dvaja bratia ako podieloví spoluvlastníci. Ak ho žiadny z nich nesprevádza do ohlasovne, musí predložiť písomný súhlas oboch spoluvlastníkov s osvedčenými podpismi; súhlas len jedného z nich nestačí, pretože zákon výslovne vyžaduje súhlas „všetkých spoluvlastníkov“.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Nds/2/2020](https://www.nsud.sk/data/att/96b/512438.0f1d18.pdf) — 28. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Nds-2-2020.md)
+  > „Naviac, za trvalý pobyt nie je možné v zmysle ustanovenia § 3 ods. 1 zákona č. 253/1998 Z. z. považovať miesto, kde sa fyzická osoba zdržuje proti svojej vôli, ktorým je ústav na výkon trestu odňatia slobody (uznesenie Najvyššieho súdu SR z 13. decembra 2017 sp. zn. 8 Nds 8/2017, uznesenie Najvyššieho súdu SR z 25. júna 2019 sp. zn. 3 Nds 2/2019).“
+
 ### § 4
 
 **Znenie predpisu:**
@@ -188,6 +201,15 @@ Rovnaký následok – trvalý pobyt len na úrovni obce – vzniká priamo zo z
 
 Príklad: Občanovi bol na návrh vlastníka bytu v obci A zrušený trvalý pobyt podľa § 7 ods. 1 písm. f). Teraz pracuje a býva v ubytovni v obci B, ktorej prevádzkovateľ mu súhlas s prihlásením nedá. Môže sa prihlásiť na trvalý pobyt v obci B podľa § 5; písomnosti mu budú doručované na adresu obecného úradu v obci B.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/18/2025](https://obcan.justice.sk/content/public/item/c11d330c-36fb-47ff-ab5e-d7a9930712bb) — 18. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-18-2025.md)
+  > „K námietke sťažovateľa, že mu nemožno účinne doručovať písomnosti z dôvodu, že nemá trvalý pobyt, kasačný súd uvádza, že právny poriadok Slovenskej republiky upravuje aj túto situáciu.“
+  >
+  > „Z uvedeného vyplýva, že ani osoba bez stáleho pobytu nezostáva mimo dosahu doručovania. Zákon jej poskytuje zákonný mechanizmus, prostredníctvom ktorého možno zabezpečiť doručovanie úradných písomností.“
+- *NS SR* [3Ndob/66/2024](https://obcan.justice.sk/content/public/item/d6432d03-b56e-4acb-8e24-4c7d02d8a1de) — 23. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndob-66-2024.md)
+  > „Ide o stav výslovne predpokladaný v § 5 zákona č. 253/1998 Z. z., pričom na účely doručovania písomností od štátnych orgánov, teda aj súdov, je v určitom prípade adresa sídla obecného úradu obce adresou občana.“
+
 ### § 6
 
 **Znenie predpisu:**
@@ -205,6 +227,14 @@ Odsek 2 určuje formu ohlásenia – odhlasovací lístok podľa vzoru ministers
 Odsek 3 umožňuje skončiť trvalý pobyt aj dodatočne, keď sa už občan zdržiava v zahraničí. Ohlásenie sa uskutoční prostredníctvom zastupiteľského úradu Slovenskej republiky alebo splnomocneného zástupcu v Slovenskej republike, ktorí doručia ohlasovni odhlasovací lístok s osvedčeným podpisom občana. Na rozdiel od odseku 1 je dňom skončenia trvalého pobytu deň doručenia lístka ohlasovni, nie deň skutočného odchodu.
 
 Na základe ohlásenia podľa odsekov 1 a 3 ohlasovňa zruší záznam o trvalom pobyte podľa § 7 ods. 1 písm. c). V registri sa občan následne vedie ako občan bez trvalého pobytu na území Slovenskej republiky s údajmi podľa § 16 písm. b). Ak má na území Slovenskej republiky trvať jeho pobyt viac ako 90 dní, môže ohlásiť prechodný pobyt podľa § 8 ods. 1 druhej časti vety.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/178/2018](https://obcan.justice.sk/content/public/item/00bb6619-28fe-4504-81ec-16ec496dd143) — 27. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-178-2018.md)
+  > „Týmto nebolo dotknuté právo poškodenej osoby na prípadnú náhradu škody spôsobenej jej porušením povinností žalobcami, vyplývajúcim im z osobitného predpisu, ktorým je zákon č. 253/1998 Z. z. o hlásení pobytu občanov SR. S porušením tejto povinnosti však ust. § 47 ods. 2 O. s. p. nespájalo účinky účinného uplatnenia tzv. fikcie doručenia písomnosti.“
+  >
+  > „Navyše ust. § 6 ods. 1 zákona č. 253/1998 Z. z. o hlásení pobytu občanov SR dopadá na situácie, kedy povinnosť ohlásiť skončenie trvalého pobytu ohlasovni, ktorá vedie údaje o trvalom pobyte, zaťažuje toho, kto sa pripravuje na vycestovanie do zahraničia s cieľom trvalo žiť v zahraničí.“
+  *Poznámka:* Rozhodnutie posudzuje doručovanie podľa § 47 ods. 2 Občianskeho súdneho poriadku (zákon č. 99/1963 Zb.), ktorý bol k 1. 7. 2016 nahradený Civilným sporovým poriadkom.
 
 ### § 7
 
@@ -285,6 +315,12 @@ Odsek 4 určuje hlásené údaje odkazom na § 11 – okrem osobných údajov a 
 Odsek 5 obmedzuje predpokladanú dobu prechodného pobytu na najviac päť rokov; po jej uplynutí ho možno ohlásiť znova. Ak sa pobyt skončí skôr, občan je povinný to ohlásiť. Ak tak neurobí, ohlasovňa záznam zruší na návrh vlastníka alebo všetkých spoluvlastníkov. Odsek 6 tento návrh umožňuje aj nezávisle od nesplnenia ohlasovacej povinnosti, teda kedykoľvek pred uplynutím ohlásenej doby. Na rozdiel od § 7 ods. 1 písm. f) zákon pri prechodnom pobyte nevyžaduje preukazovať absenciu užívacieho práva ani nevylučuje určité osoby, vlastník tak má silnejšie postavenie.
 
 Príklad: Študentka s trvalým pobytom v Prešove si prenajme byt v Bratislave na štyri roky. Môže ohlásiť prechodný pobyt v príslušnej mestskej časti na predpokladanú dobu štyroch rokov, potrebuje však súhlas vlastníka bytu podľa § 3 ods. 8 písm. d). Ak nájom skončí po dvoch rokoch, je povinná skončenie ohlásiť; inak môže zrušenie záznamu navrhnúť vlastník.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+  > „Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava“
+  *Poznámka:* Evidenčný charakter prihlásenia na trvalý pobyt upravuje v aktuálnom znení § 3 ods. 3; § 3 ods. 7 sa dnes týka povinnosti hlásiť trvalý pobyt.
 
 ### § 9 — Pobyt občana v zahraničí
 

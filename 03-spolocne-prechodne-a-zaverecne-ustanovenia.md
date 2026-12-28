@@ -74,6 +74,11 @@ Odsek 3 deklaruje, že zákon nemení predpisy o ochrane osobných údajov (pozn
 
 Odsek 4 výslovne oprávňuje Slovenskú informačnú službu a Vojenské spravodajstvo spracúvať na účely plnenia úloh podľa osobitných predpisov (poznámka [9a]) osobné údaje vedené podľa § 11, § 15 až § 17b, § 23b a § 24 ods. 1, teda údaje z evidencie pobytu, z registra, z registra fyzických osôb aj z kníh ubytovaných. Ustanovenie tak vytvára výslovný zákonný základ pre spracúvanie, ktoré § 25 upravuje z pohľadu prístupu k jednotlivým evidenciám.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/30/2023](https://obcan.justice.sk/content/public/item/02d39bb4-721d-4269-9701-93eb19442787) — 27. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-30-2023.md)
+  > „Jeho strohý poukaz na povahu žalovaného - orgán miestnej samosprávy podľa názoru najvyššieho správneho súdu neobstojí, nakoľko v predmetnej veci žalovaný ako mestská časť na úseku hlásenia a evidencie pobytu občanov a registra konal v rámci preneseného výkonu štátnej správy (pozri § 26 ods. 1 zákona č. 253/1998 Z. z.). Pod pojmom prenesený výkon štátnej správy na obce / mestskej časti treba rozumieť výkon štátnej správy cez tzv. nepriamych vykonávateľov štátnej správy, kde patria aj obce i mestá, ktoré v mene, na účet, v záujme a na zodpovednosť štátu vykonávajú právnymi predpismi v presne vymedzenom rozsahu zverený výkon štátnej správy.“
+
 ### § 26a — Opatrenia proti nečinnosti
 
 **Znenie predpisu:**
