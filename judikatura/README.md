@@ -6,7 +6,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 7 rozhodnutí, 
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
-| NS SR | [2Urto/9/2017](NS-SR-2Urto-9-2017.md) | 6. 12. 2017 | rozsudok | § 2; § 8 | [NS-SR-2Urto-9-2017.md](NS-SR-2Urto-9-2017.md) |
+| NS SR | [2Urto/9/2017](NS-SR-2Urto-9-2017.md) | 6. 12. 2017 | uznesenie | § 2; § 8 | [NS-SR-2Urto-9-2017.md](NS-SR-2Urto-9-2017.md) |
 | NS SR | [3Ndob/66/2024](NS-SR-3Ndob-66-2024.md) | 23. 10. 2024 | uznesenie | § 5 | [NS-SR-3Ndob-66-2024.md](NS-SR-3Ndob-66-2024.md) |
 | NS SR | [8Cdo/178/2018](NS-SR-8Cdo-178-2018.md) | 27. 3. 2019 | rozsudok | § 6 | [NS-SR-8Cdo-178-2018.md](NS-SR-8Cdo-178-2018.md) |
 | NS SR | [8Nds/2/2020](NS-SR-8Nds-2-2020.md) | 28. 5. 2020 | uznesenie | § 3 | [NS-SR-8Nds-2-2020.md](NS-SR-8Nds-2-2020.md) |

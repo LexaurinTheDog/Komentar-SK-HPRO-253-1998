@@ -14,7 +14,7 @@ Vyťažených bolo 8 judikatúrnych téz z 7 miestnych rozhodnutí.
 
 ### [§ 2 — Pobyt](01-hlasenie-pobytu-a-evidencia-pobytu.md)
 
-- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, rozsudok, citovaná pasáž
+- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, uznesenie, citovaná pasáž
   > „Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava (uznesenie najvyššieho súdu zo 16. augusta 2016, sp. zn. 2 Ndt 16/2016, uverejnené v Zbierke stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod č. 14, ročník 2017).“
 - *NS SR* [9So/113/2016](judikatura/NS-SR-9So-113-2016.md) ([plný text](https://www.nsud.sk/data/att/f68/571232.cf2fa8.pdf)) — 28. 6. 2017, rozsudok, citovaná pasáž
   > „Vzhľadom na evidenčný charakter prihlásenia sa občana na trvalý pobyt za bydlisko na účely § 1 ods. 1 zákona o poskytovaní vianočného príspevku treba podľa názoru odvolacieho súdu za bydlisko považovať miesto, kde sa táto osoba zdržuje s úmyslom trvale sa tu zdržiavať. Spravidla je to miesto, kde je prihlásená k trvalému pobytu, príp. miesto, kde má osoba rodinu, byt, zamestnanie, poskytovanú lekársku starostlivosť a pod.“
@@ -42,7 +42,7 @@ Vyťažených bolo 8 judikatúrnych téz z 7 miestnych rozhodnutí.
 
 ### [§ 8 — Prechodný pobyt](01-hlasenie-pobytu-a-evidencia-pobytu.md)
 
-- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, rozsudok, citovaná pasáž
+- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, uznesenie, citovaná pasáž
   > „Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava“
 
 ### [§ 26](03-spolocne-prechodne-a-zaverecne-ustanovenia.md)

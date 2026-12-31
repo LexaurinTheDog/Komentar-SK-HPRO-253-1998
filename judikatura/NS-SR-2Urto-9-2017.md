@@ -6,7 +6,7 @@
 | Spisová značka | 2Urto/9/2017 |
 | ECLI | ECLI:SK:NSSR:2017:9017200195.1 |
 | Dátum rozhodnutia | 6. 12. 2017 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/1998/253/20160927.html#paragraf-2) |
 

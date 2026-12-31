@@ -40,7 +40,7 @@ Pre prax je podstatné, že pojem pobytu v tomto zákone je evidenčný a admini
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
   > „Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava (uznesenie najvyššieho súdu zo 16. augusta 2016, sp. zn. 2 Ndt 16/2016, uverejnené v Zbierke stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod č. 14, ročník 2017).“
   *Poznámka:* Evidenčný charakter prihlásenia na trvalý pobyt upravuje v aktuálnom znení § 3 ods. 3; § 3 ods. 7 sa dnes týka povinnosti hlásiť trvalý pobyt.
 - *NS SR* [9So/113/2016](https://www.nsud.sk/data/att/f68/571232.cf2fa8.pdf) — 28. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9So-113-2016.md)
@@ -318,7 +318,7 @@ Príklad: Študentka s trvalým pobytom v Prešove si prenajme byt v Bratislave 
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
   > „Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava“
   *Poznámka:* Evidenčný charakter prihlásenia na trvalý pobyt upravuje v aktuálnom znení § 3 ods. 3; § 3 ods. 7 sa dnes týka povinnosti hlásiť trvalý pobyt.
 
